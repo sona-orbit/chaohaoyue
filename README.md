@@ -2,7 +2,7 @@
 
 Chaohaoyue is a LINE appointment service for clinics. Patients book, reschedule, cancel and check appointments in the clinic's LINE Official Account, without installing an app, and the front desk manages appointments and messages on a computer. A judgment model trained for appointments answers first, even after hours, and hands anything that needs a person to the front desk. Appointment and patient data can be linked to the clinic's existing HIS.
 
-[Website](https://sona-orbit.github.io/chaohaoyue/) · [How the model decides](https://sona-orbit.github.io/chaohaoyue/model/) · [Data and security](https://sona-orbit.github.io/chaohaoyue/security/) · [FAQ](https://sona-orbit.github.io/chaohaoyue/support/) · [Privacy](https://sona-orbit.github.io/chaohaoyue/privacy/)
+[Website](https://sonaorbit.app/chaohaoyue/) · [How the model decides](https://sonaorbit.app/chaohaoyue/model/) · [Data and security](https://sonaorbit.app/chaohaoyue/security/) · [FAQ](https://sonaorbit.app/chaohaoyue/support/) · [Privacy](https://sonaorbit.app/chaohaoyue/privacy/)
 
 ## Features
 
@@ -18,12 +18,12 @@ Chaohaoyue is a LINE appointment service for clinics. Patients book, reschedule,
 
 These articles are in Traditional Chinese.
 
-- [When a clinic's LINE booking bot should not reply](https://sona-orbit.github.io/chaohaoyue/blog/when-a-clinic-line-bot-should-not-reply/)
-- [Online booking through a clinic's LINE Official Account: how patients book and how the front desk confirms](https://sona-orbit.github.io/chaohaoyue/blog/clinic-line-official-account-online-booking/)
+- [When a clinic's LINE booking bot should not reply](https://sonaorbit.app/chaohaoyue/blog/when-a-clinic-line-bot-should-not-reply/)
+- [Online booking through a clinic's LINE Official Account: how patients book and how the front desk confirms](https://sonaorbit.app/chaohaoyue/blog/clinic-line-official-account-online-booking/)
 
 ## About this repository
 
-- Source of the Chaohaoyue website, served by GitHub Pages at https://sona-orbit.github.io/chaohaoyue/
+- Source of the Chaohaoyue website, served by GitHub Pages at https://sonaorbit.app/chaohaoyue/
 - Pages in Traditional Chinese.
 - Static HTML and CSS; this repository holds the generated pages only.
 - Published by Sona Orbit. Issues and pull requests are turned off. For pricing, email sona.orbit.hi@gmail.com.

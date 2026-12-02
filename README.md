@@ -26,4 +26,4 @@ These articles are in Traditional Chinese.
 - Source of the Chaohaoyue website, served by GitHub Pages at https://sonaorbit.app/chaohaoyue/
 - Pages in Traditional Chinese.
 - Static HTML and CSS; this repository holds the generated pages only.
-- Published by Sona Orbit. Issues and pull requests are turned off. For pricing, email sona.orbit.hi@gmail.com.
+- Published by Sona Orbit. Issues and pull requests are turned off. For pricing, email hello@sonaorbit.app.
